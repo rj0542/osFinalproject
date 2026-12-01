@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/rpc_client.dir/src/rpc_client_main.cpp.o -o rpc_client  librpc_core.a 

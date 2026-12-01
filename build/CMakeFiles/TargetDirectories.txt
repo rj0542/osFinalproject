@@ -1,0 +1,14 @@
+/workspaces/osFinalproject/build/CMakeFiles/echo_server.dir
+/workspaces/osFinalproject/build/CMakeFiles/echo_client.dir
+/workspaces/osFinalproject/build/CMakeFiles/chat_server.dir
+/workspaces/osFinalproject/build/CMakeFiles/rpc_core.dir
+/workspaces/osFinalproject/build/CMakeFiles/security_core.dir
+/workspaces/osFinalproject/build/CMakeFiles/rpc_server.dir
+/workspaces/osFinalproject/build/CMakeFiles/rpc_client.dir
+/workspaces/osFinalproject/build/CMakeFiles/secure_rpc_client.dir
+/workspaces/osFinalproject/build/CMakeFiles/log_service.dir
+/workspaces/osFinalproject/build/CMakeFiles/vertex_core.dir
+/workspaces/osFinalproject/build/CMakeFiles/bot_test.dir
+/workspaces/osFinalproject/build/CMakeFiles/secure_rpc_server.dir
+/workspaces/osFinalproject/build/CMakeFiles/edit_cache.dir
+/workspaces/osFinalproject/build/CMakeFiles/rebuild_cache.dir

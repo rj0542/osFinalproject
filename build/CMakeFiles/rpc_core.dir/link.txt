@@ -1,0 +1,2 @@
+/usr/bin/ar qc librpc_core.a CMakeFiles/rpc_core.dir/src/protocol.cpp.o CMakeFiles/rpc_core.dir/src/rpc.cpp.o
+/usr/bin/ranlib librpc_core.a

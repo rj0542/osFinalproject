@@ -1,0 +1,2 @@
+/usr/bin/ar qc libvertex_core.a CMakeFiles/vertex_core.dir/src/vertex_client.cpp.o
+/usr/bin/ranlib libvertex_core.a

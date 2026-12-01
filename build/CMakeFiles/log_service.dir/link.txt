@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/log_service.dir/src/log_service.cpp.o -o log_service 

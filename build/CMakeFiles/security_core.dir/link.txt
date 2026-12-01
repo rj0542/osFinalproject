@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsecurity_core.a CMakeFiles/security_core.dir/src/security.cpp.o
+/usr/bin/ranlib libsecurity_core.a

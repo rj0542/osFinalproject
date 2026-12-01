@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/secure_rpc_client.dir/src/secure_rpc_client.cpp.o -o secure_rpc_client  librpc_core.a libsecurity_core.a /usr/lib/x86_64-linux-gnu/libssl.so /usr/lib/x86_64-linux-gnu/libcrypto.so -lsodium 
