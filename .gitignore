@@ -1,0 +1,14 @@
+# Secrets and credentials (NEVER commit)
+*.json
+.env
+demo_env.sh
+certs/*.key
+
+# Build directories
+build/
+build-asan/
+build-tsan/
+
+# Runtime logs and persisted chat history
+logs/
+chat_history.dat
